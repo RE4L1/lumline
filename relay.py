@@ -87,6 +87,15 @@ def _read_json(path, default):
         return default
 
 
+def _dll_profile():
+    """The Lumline player the DLL signed in (cloud.use_token), or None: then the old local profiles (accounts.py)."""
+    try:
+        c = _cloud()
+        return c.dll_profile() if c and hasattr(c, 'dll_profile') else None
+    except Exception:
+        return None
+
+
 def _cloud():
     return cloud if cloud is not None and cloud.enabled() else None
 
@@ -308,7 +317,10 @@ def handle(server, addr, conn, plain, log):
     ckey = client_key(addr)
     CURRENT_HOST = CLIENT_HOSTS.get(ckey, '127.0.0.1')
     want = CLIENT_PROFILES.get(ckey)
-    if not want and ckey == 'local' and any(k != 'local' for k in CLIENT_PROFILES):
+    dll = _dll_profile() if ckey == 'local' else None
+    if dll:
+        want = dll
+    elif not want and ckey == 'local' and any(k != 'local' for k in CLIENT_PROFILES):
         try:
             import accounts
             want = accounts.current()
@@ -316,7 +328,7 @@ def handle(server, addr, conn, plain, log):
             want = None
     if want and (not _PROFILE or _PROFILE[0] != want[0]):
         set_profile(*want)
-    if ckey == 'local':                           # logged out in the overlay: no online answers until a login
+    if ckey == 'local' and not dll:               # logged out in the overlay: no online answers until a login
         try:
             import accounts
             if accounts.current() is None:
@@ -331,9 +343,9 @@ def handle(server, addr, conn, plain, log):
         if user != 'Tracking' and ckey == 'local':
             try:
                 import accounts
-                cur = accounts.current()
+                cur = dll or accounts.current()
             except Exception:
-                cur = None
+                cur = dll
             if cur and (not _PROFILE or _PROFILE[0] != cur[0]):
                 set_profile(*cur, log=log)
             if cur:

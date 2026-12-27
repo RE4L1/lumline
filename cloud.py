@@ -370,6 +370,48 @@ def linked(pid, name, folder, token):
     start()
 
 
+# ---- the DLL owns the sign-in (CLOUD_PLAN section 8, step 1): it signs in with Lumline itself and hands the relay
+# its token (POST /api/lumline/use, this PC only). The relay then plays as that Lumline player: no local profile. ----
+DLL = globals().get('DLL', {'pid': None, 'name': '', 'folder': ''})     # kept when logger.py reloads this file
+
+
+def use_token(token):
+    """-> (ok, message). Checks the token with Lumline (GET /v1/me) and makes that player the one the game plays as."""
+    if not isinstance(token, str) or not re.match(r'^[0-9a-f]{64}$', token):
+        return False, 'Bad token.'
+    s, me = _call('GET', '/v1/me', token=token)
+    if s != 200 or not isinstance(me, dict) or not isinstance(me.get('pid'), int):
+        return False, 'Lumline did not accept this sign-in.'
+    pid = me['pid']
+    folder = os.path.join(HERE, 'profiles', f'lumline_{pid}')        # ghost cache and card data of this player
+    os.makedirs(folder, exist_ok=True)
+    _save_token(pid, token)
+    DLL.update(pid=pid, name=str(me.get('name') or ''), folder=folder)
+    set_profile(pid)
+    return True, DLL['name']
+
+
+def forget_token():
+    """POST /api/lumline/forget: the DLL logged out. The token is dropped here too."""
+    pid = DLL['pid']
+    DLL.update(pid=None, name='', folder='')
+    if pid is not None:
+        c = _config()
+        if str(pid) in (c.get('tokens') or {}):
+            del c['tokens'][str(pid)]
+            tmp = CONFIG + '.tmp'
+            with open(tmp, 'w', encoding='utf-8') as f:
+                json.dump(c, f, indent=1)
+            os.replace(tmp, CONFIG)
+        if _state['profile'] == pid:
+            _state['profile'] = None
+
+
+def dll_profile():
+    """(Lumline pid, name, folder) of the player the DLL signed in, or None."""
+    return (DLL['pid'], DLL['name'] or 'Player', DLL['folder']) if DLL['pid'] is not None else None
+
+
 # ---- control API for the overlay's Lumline section (logger.py routes /api/lumline/* here, this PC only) ----
 _pending = {}                            # local pid -> (state, started)
 
@@ -387,6 +429,16 @@ def api(method, path, body, pid):
         return 200, st
     if method != 'POST':
         return 404, {'ok': False, 'message': 'Not found.'}
+    if path == '/api/lumline/use':                   # the DLL signed in with Lumline: play as that player
+        try:
+            tok = json.loads(body or b'{}').get('token')
+        except ValueError:
+            tok = None
+        ok, m = use_token(tok) if cfg.get('url') else (False, 'Lumline is off.')
+        return (200 if ok else 401), {'ok': ok, 'message': m if not ok else 'Playing as ' + (m or 'your Lumline profile') + '.'}
+    if path == '/api/lumline/forget':
+        forget_token()
+        return 200, {'ok': True}
     if not cfg.get('url'):
         return 409, {'ok': False, 'message': 'Shared online (Lumline) is not set up on this server.'}
     if not pid:
