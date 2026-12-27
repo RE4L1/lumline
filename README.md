@@ -22,3 +22,6 @@ it, is listed in [SECURITY.md](https://github.com/RE4L1/legends-enhanced/blob/ma
 
 The installed copy lives in `%USERPROFILE%\.rl-server`; those are the same plain Python files, so you can read
 exactly what runs.
+
+Rayman, Rayman Legends and Ubisoft are trademarks of Ubisoft Entertainment. No game files are included here: the mod
+pack downloads its mods from GameBanana, and Lumline needs your own copy of the game.
