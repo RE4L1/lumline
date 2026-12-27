@@ -1,0 +1,228 @@
+Legends Enhanced - Terms
+Version 2026-12-25.3
+
+This one document has two parts: the rules of use (sections 1-11) and the Privacy Policy
+(sections 12-22).
+By ticking the box in the game overlay you agree to both. Please read them; they are short.
+
+SHORT VERSION
+- This is a free, unofficial fan project. It is not made or supported by Ubisoft, Valve or Discord.
+- You need your own legal copy of Rayman Legends.
+- The server that keeps your online data normally runs on your own PC. If you join a server run by
+  someone else, that person keeps it and is responsible for it.
+- Lumline's shared online service lets players on different PCs see each other on the
+  boards. When you log in with Steam, your server sends Lumline your profile name and player card,
+  your challenge results and best ghost runs, and a log of your game's online activity (section 13a).
+- Only what the online features need is kept. Nothing is sold, shared for advertising or used to
+  track you. You can delete your account in the overlay at any time.
+- Play fair. Cheaters can be removed and banned.
+- The software comes with no guarantee, as far as the law allows.
+
+
+=== RULES OF USE ===
+
+1. Who we are
+   "Legends Enhanced" (the "project", "we") is free, unofficial fan software for Rayman Legends:
+   version.dll, its overlay and the server program, together called Lumline, which bring back the
+   game's online features (challenges, leaderboards, ghosts, friends), and the Legendary Upgrade
+   mod pack. It is not made, endorsed or supported by Ubisoft, Valve (Steam) or
+   Discord. Rayman, Rayman Legends and Ubisoft are trademarks of Ubisoft Entertainment; Steam is a
+   trademark of Valve Corporation; Discord is a trademark of Discord Inc. These names are used only
+   to say what the software works with.
+   Contact: https://github.com/RE4L1/legends-enhanced/issues
+
+2. Who runs the server
+   The server is the program that keeps profiles and scores. Usually it runs on your own PC, and you
+   run it for yourself. Someone may also run a shared server for other players (the "server
+   operator"). A server operator is responsible for their own server, the data on it and how they
+   moderate it, and must follow the law that applies to them, including the Privacy Policy below.
+
+3. Your game and these terms
+   - You need your own legal copy of Rayman Legends. This project does not give you the game and does
+     not remove or get around any copy protection.
+   - Using the online features means you accept this document. If you don't, just don't log in:
+     the game keeps working offline.
+
+4. Age
+   You must be old enough to agree to this yourself where you live (in many countries 13, in some
+   up to 16). If you are younger, a parent or guardian must agree for you and help you use it.
+   Parents can delete a child's account at any time (section 19).
+
+5. Logging in
+   You log in by linking your Steam or Discord account. Their own terms and privacy policies still
+   apply to those accounts. Keep your PC and your accounts safe: whoever can use them can play as
+   you. Your name on the server is the user name of your game (with Ubisoft Connect: your Ubisoft
+   name). It updates when that name changes.
+
+6. Play fair
+   You must not:
+   - cheat: send changed or faked scores or ghosts, or use changed game files or a changed
+     version.dll to get results you did not play;
+   - attack, overload, scan or try to break into any server, or another player's profile or PC;
+   - pretend to be another player, or use a name that is offensive, hateful or breaks the law;
+   - use the project to break any law or anyone else's rights.
+   The software checks results and refuses ones that can't be real. A server operator may remove
+   scores, ghosts or profiles, and ban the Steam or Discord account behind them, if these rules are
+   broken. Bans are decided by people, not automatically.
+
+7. What you upload
+   Your profile name, scores and ghost runs are shown to other players on the same server. You
+   allow the server you play on to store and show them for that purpose. You can remove them by
+   deleting your account (section 19).
+
+8. Updates and downloads
+   - If "Update automatically" is on (Options; on by default), version.dll checks the project's
+     release page on GitHub and installs new versions. Only files signed by the project are installed.
+     You can turn this off at any time.
+   - If Python is missing, the software can offer to download the official package from python.org.
+     It only does this if you say yes.
+
+9. No guarantee
+   The software and any server are free and given "as is", without any guarantee that they work,
+   stay available, keep your data, or are free of errors. They may change or stop at any time.
+
+10. Limits of liability
+   As far as the law allows, the people who make the project and the people who run servers are
+   not liable for any loss or damage from using or not being able to use them, including lost data
+   or progress. Nothing in this document limits a liability that the law does not allow to be
+   limited (for example for death or personal injury caused by negligence, or for fraud), or takes
+   away rights you have as a consumer under the law of the country where you live.
+
+11. Ending, changes and the rest
+   - You can stop at any time and delete your account (section 19).
+   - A server operator may end your access if you break these terms.
+   - If this document changes, the game shows the new version and asks you to accept it again before
+     you log in. The version date is at the top.
+   - If a part of this document can't be enforced, the rest still applies.
+   - If you think something you own is used in this project without permission, or you have any
+     other complaint, contact us (section 1) and we will look at it.
+   - Open-source parts: Dear ImGui (MIT licence) and QR Code generator by Project Nayuki (MIT
+     licence). Their licences come with the source code.
+
+
+=== PRIVACY POLICY ===
+
+12. Who is responsible for your data
+   For Lumline (section 13a), the project (we) is responsible. Otherwise the project receives none of
+   your data: the person who runs the server you play on is responsible for the data on it (the
+   "data controller" in laws such as the EU and UK GDPR). On your own PC, that is you. On a shared
+   server, it is its operator. If you have questions about a shared server, ask its operator. For
+   questions about the software, contact us (section 1).
+
+13. What the server keeps
+   - Profile: your profile name, a profile number, when it was made, and the version and date of
+     the terms you accepted.
+   - Your online game data: challenge scores, where and in which costume your best run ended, cups,
+     ghost runs and your friends list on that server.
+   - Steam or Discord link: only a one-way code made from your account number, never the number
+     itself. It can't be turned back into your account.
+   - Player key: a one-way code of a key made on your PC, so your PC can log in by itself.
+   - Publishing build with Ubisoft Connect: a one-way code made from your Ubisoft account number,
+     scrambled again with the server's own secret, so one Ubisoft account belongs to one profile.
+     Your Ubisoft account number itself is not sent or kept.
+   - Ban list (only if someone was banned): the one-way codes of the banned Steam / Discord accounts.
+   - Technical log (capture.log): the game's online messages, used to find faults and cheating.
+     Passwords, keys and login codes are removed from it. On a shared server it also shows the
+     internet (IP) address of each PC that connects.
+   - For a few minutes, in memory only: how many results you sent recently (to stop flooding) and
+     one-time login checks.
+
+13a. What Lumline receives
+   Lumline's shared online service (rl-server.lumline.workers.dev, run on Cloudflare) connects
+   the players' servers.
+   Logging in with Steam logs you in to Lumline too. Your server then sends it:
+   - A one-way code made from your Steam account number (never the number itself), your profile
+     name, and when you signed in and were last seen.
+   - Your player card: costume, the country flag the game shows, Awesomeness level, cups, Cups
+     Ranking points and place, challenges played, game statistics (distance, lums, deaths, jumps,
+     kills), the game build and region the game reports, and how many friends you have (not who).
+   - Your challenge results, and the ghost run of your best result on each challenge.
+   - A log of your game's online activity: what the game asked your server and the answers
+     (challenges opened, leaderboards viewed, results sent, ghosts loaded, profile syncs), with
+     times. Folder paths, IP addresses, account numbers, e-mail addresses and codes are removed
+     from it on your PC before it is sent.
+   Other players see your name, card, results and ghost runs on their boards. Only the project's
+   administrators see the code, the times and the activity log. The activity log is kept 30 days.
+
+14. What is never collected
+   Your real name, e-mail address, passwords, payment details, Steam or Discord login tokens, your
+   location, contacts or files. No advertising, analytics or tracking of any kind. No cookies.
+
+15. What stays on your PC only
+   - A random secret for your player key (player.key in the .rl-server folder in your user folder,
+     encrypted so only your Windows user can read it).
+   - Your settings (rlonline.ini) and a technical log (version_proxy.log) in the game folder. The log
+     shows your game user name.
+   - To check that it runs on a real copy, the publishing build reads your Ubisoft account number from
+     Ubisoft Connect on your PC; it is only used on your PC (and for the one-way code above).
+   - When the game runs through Steam, your PC's key is made from a random secret together with the
+     Steam account signed in, so each Steam account on the PC logs in to its own profile by itself.
+     The Steam account number is only used inside that key on your PC (without Steam: the save name).
+   - When you link Steam in the publishing build, your Steam account number is passed to the server
+     on your PC once, to check it is the same account you sign in with. It is not kept.
+   - When the game asks for your Ubisoft friends, their account numbers are passed to the server only
+     to answer that request. They are not kept or logged.
+
+16. Why we use it (and the legal basis)
+   - To give you the online features you asked for: your profile, scores, ghosts, friends and
+     automatic login (needed to provide the service you agreed to).
+   - To keep the service fair and safe: checking results, stopping cheating and abuse, bans, the
+     technical log and Lumline's activity log (legitimate interest in a working, fair service).
+   We don't use your data for anything else. Results that can't be real are refused automatically,
+   but this doesn't decide anything else about you; bans are always decided by a person.
+
+17. Who can see it and who gets it
+   - Other players on the same server see your profile name, scores, cups and ghost runs, and your
+     friends see you in their friends list.
+   - The server operator can see everything the server keeps (section 13).
+   - Lumline (section 13a): other players see your name, card, results and ghost runs; the project's
+     administrators see everything Lumline keeps. Cloudflare stores it for us (in its Eastern Europe
+     region) and handles it only on our behalf.
+   - Nothing is sold or given to anyone else, except where the law requires it.
+   - Outside services you use: when you link, you sign in on Steam's or Discord's own website or app;
+     they tell the server only your account number (Discord is asked only for "identify"). The update
+     check contacts GitHub, and a Python download contacts python.org; they see your IP address like
+     any website visit. Their own privacy policies apply.
+
+18. Where it is and how long
+   - The data is kept on the PC that runs the server, in its .rl-server folder. A shared server may be
+     in another country; its operator must protect your data as the law requires for such transfers.
+   - It is kept while your account exists. When you delete your account, your profile, scores,
+     ghosts and friend links are deleted at once. The technical log is kept only as long as needed to
+     fix problems; server operators should clear it regularly (at most 90 days is recommended).
+   - Ban codes are kept as long as the ban lasts.
+   - Lumline keeps your player, results and ghosts while your account exists, and its activity log
+     for 30 days.
+
+19. Your rights and how to use them
+   Depending on where you live (for example under the EU/UK GDPR, California's CCPA, Brazil's LGPD,
+   Canada's PIPEDA or Australia's Privacy Act) you may have the right to: see the data about you,
+   get a copy of it, have it corrected or deleted, object to or limit how it is used, and withdraw
+   your agreement. We never sell or "share" your data for advertising, and you won't be treated
+   worse for using your rights.
+   - Delete your account: overlay (F1) > Delete Account. This deletes your profile, scores, ghosts
+     and friend links on that server, and your player, results, ghosts and activity log on Lumline.
+     Your game save on your PC is not touched. If Lumline can't be reached at that moment, ask us
+     (section 1) and we delete your Lumline data.
+   - Everything on your own server and your PC's key: close the game and delete the .rl-server folder
+     in your user folder (C:\Users\<your name>\.rl-server).
+   - Your settings: delete rlonline.ini in the game folder.
+   - Remove the link from your Steam or Discord side: Discord > User Settings > Authorized Apps.
+   - On a shared server, ask its operator for anything else (they should answer within one month).
+   You also have the right to complain to the data protection authority where you live.
+
+20. Children
+   The project does not ask for or keep contact details from anyone, including children. If you are a
+   parent and believe your child uses it without your permission, delete the account (section 19) or
+   ask the server operator to.
+
+21. Security
+   Account numbers are stored only as one-way codes; your local key is encrypted for your Windows
+   user; the login needs a real Steam or Discord sign-in; updates must be signed; the server's control
+   functions only answer the PC it runs on. No system is perfectly safe: if a server operator finds
+   that data was exposed, they must tell the players affected and, where the law requires, the
+   authorities.
+
+22. Changes to this policy
+   If this policy changes, the game shows the new version and asks you to accept it again before you
+   log in.
